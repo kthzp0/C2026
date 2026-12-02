@@ -1,5 +1,8 @@
 #include <stdio.h>
 
 int main(void) {
-	printf("Hello World!");
+	
+	printf("I like C programmin");
+	printf("My name is Taehyeong Kim");
+
 }
