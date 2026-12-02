@@ -2,5 +2,5 @@
 
 int main(void) {
 	printf("Hello World!");
-	printf("I am Ironman");
+	printf("I am UOS student");
 }
